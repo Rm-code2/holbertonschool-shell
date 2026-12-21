@@ -6,3 +6,4 @@ This repository contains Shell and Linux basics exercises.
 - permissions/1-who_am_i: prints the effective username of the current user.
 - permissions/2-groups: prints all the groups the current user is part of.
 - permissions/3-new_owner: changes the owner of the file hello to the user betty.
+- permissions/4-empty: creates an empty file called hello.
