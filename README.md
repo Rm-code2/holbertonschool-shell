@@ -8,3 +8,4 @@
 - `io_redirections_and_filters/6-third_line`: Displays the third line of the file `iacta`.
 - `io_redirections_and_filters/7-file`: Creates a file named `\*\\'"Best School"\'\\*$\?\*\*\*\*\*:)` containing `Best School` followed by a new line.
 - `io_redirections_and_filters/8-cwd_state`: Writes the result of `ls -la` into the file `ls_cwd_content`, overwriting it if it exists.
+- `io_redirections_and_filters/9-duplicate_last_line`: Duplicates the last line of the file `iacta`.
