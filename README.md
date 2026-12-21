@@ -3,3 +3,4 @@
 - `io_redirections_and_filters/1-confused_smiley`: Displays a confused smiley `"(Ôo)'`.
 - `io_redirections_and_filters/2-hellofile`: Displays the content of the `/etc/passwd` file.
 - `io_redirections_and_filters/3-twofiles`: Displays the content of `/etc/passwd` and `/etc/hosts`.
+- `io_redirections_and_filters/4-lastlines`: Displays the last 10 lines of `/etc/passwd`.
