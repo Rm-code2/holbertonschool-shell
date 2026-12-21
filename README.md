@@ -2,3 +2,4 @@
 - `io_redirections_and_filters/0-hello_world`: Prints "Hello, World" followed by a new line.
 - `io_redirections_and_filters/1-confused_smiley`: Displays a confused smiley `"(Ôo)'`.
 - `io_redirections_and_filters/2-hellofile`: Displays the content of the `/etc/passwd` file.
+- `io_redirections_and_filters/3-twofiles`: Displays the content of `/etc/passwd` and `/etc/hosts`.
