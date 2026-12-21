@@ -1,0 +1,3 @@
+chmod +x 7-file
+cat -A 7-file
+wc -l 7-file

@@ -6,3 +6,4 @@
 - `io_redirections_and_filters/4-lastlines`: Displays the last 10 lines of `/etc/passwd`.
 - `io_redirections_and_filters/5-firstlines`: Displays the first 10 lines of `/etc/passwd`.
 - `io_redirections_and_filters/6-third_line`: Displays the third line of the file `iacta`.
+- `io_redirections_and_filters/7-file`: Creates a file named `\*\\'"Best School"\'\\*$\?\*\*\*\*\*:)` containing `Best School` followed by a new line.
