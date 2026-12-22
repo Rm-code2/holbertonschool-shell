@@ -5,3 +5,5 @@
 18-letteronly: displays lines of sshd_config starting with a letter
 19-AZ: replaces A and c from input with Z and e
 20-hiago: removes all letters c and C from input
+21-reverse: reverses its input
+21-reverse: reverses its input
