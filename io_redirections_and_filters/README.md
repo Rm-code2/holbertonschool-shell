@@ -3,3 +3,4 @@
 16-whatsnext: displays lines containing root and 3 lines after them
 17-hidethisword: displays lines that do not contain bin
 18-letteronly: displays lines of sshd_config starting with a letter
+19-AZ: replaces A and c from input with Z and e
