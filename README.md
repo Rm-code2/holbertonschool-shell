@@ -13,3 +13,5 @@
 - `io_redirections_and_filters/11-directories`: Counts the number of directories and sub-directories in the current directory, hidden ones included.
 - `io_redirections_and_filters/12-newest_files`: Displays the 10 newest files in the current directory, one per line, from newest to oldest.
 - `io_redirections_and_filters/13-unique`: Reads words from standard input and prints, sorted, only the words that appear exactly once.
+
+- init_files_variables_and_expansions/0-alias: creates an alias named ls with the value rm -f *.
