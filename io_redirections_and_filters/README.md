@@ -7,3 +7,4 @@
 20-hiago: removes all letters c and C from input
 21-reverse: reverses its input
 21-reverse: reverses its input
+22-users_and_homes: displays users and home directories sorted by user
